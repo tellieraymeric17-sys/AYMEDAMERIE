@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serveur de AYMEDARMERIE | Discord</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #5865F2, #23272A);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      background: rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 900px;
+      width: 90%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+    }
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #5865F2;
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 14px;
+      margin-bottom: 20px;
+      width: fit-content;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #e0e0e0;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .btn.primary {
+      background: #5865F2;
+      color: white;
+    }
+
+    .btn.primary:hover {
+      background: #4752c4;
+      transform: translateY(-2px);
+    }
+
+    .btn.secondary {
+      border: 2px solid #fff;
+      color: #fff;
+    }
+
+    .btn.secondary:hover {
+      background: #fff;
+      color: #23272A;
+    }
+
+    .right {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      background: #23272A;
+      border-radius: 20px;
+      padding: 30px;
+      width: 100%;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.05);
+    }
+
+    .card h2 {
+      margin-bottom: 15px;
+      font-size: 24px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .stat {
+      background: rgba(255,255,255,0.05);
+      padding: 15px;
+      border-radius: 14px;
+      text-align: center;
+    }
+
+    .stat strong {
+      font-size: 22px;
+      display: block;
+    }
+
+    footer {
+      margin-top: 25px;
+      font-size: 13px;
+      color: #aaa;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 25px;
+    gap: 25px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  p {
+    font-size: 15px;
+  }
+
+  .left {
+    align-items: center;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+      .left {
+        align-items: center;
+      }
+
+      .buttons {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <span class="badge">Serveur Discord</span>
+      <h1>Serveur de AYMEDARMERIE</h1>
+      <p>
+        Découvre la communauté <strong>Serveur de AYMEDARMERIE</strong> sur Discord.
+        Discute avec d'autres membres, participe aux salons vocaux et textuels
+        et rejoins une ambiance conviviale et active.
+      </p>
+      <div class="buttons">
+        <a href="https://discord.gg/Vaw6X4nk" target="_blank" class="btn primary">Rejoindre le serveur</a>
+        <a href="#" class="btn secondary">En savoir plus</a>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="card">
+        <h2>Infos du serveur</h2>
+        <p>Une communauté Discord ouverte, active et gratuite.</p>
+        <div class="stats">
+          <div class="stat">
+            <strong>15+</strong>
+            Membres
+          </div>
+          <div class="stat">
+            <strong>24/7</strong>
+            Activité
+          </div>
+          <div class="stat">
+            <strong>Vocal</strong>
+            & Texte
+          </div>
+          <div class="stat">
+            <strong>Gratuit</strong>
+            Accès
+          </div>
+        </div>
+        <footer>
+          Propulsé par Discord • AYMEDARMERIE
+        </footer>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
